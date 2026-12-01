@@ -123,8 +123,8 @@ Fournisseur `<paquet>.bridge` (`bridge/BridgeProvider.kt`), réservé aux applis
 ```
 
 La CI (`.github/workflows/build.yml`) publie à chaque push la prerelease `latest-main` (APK
-`LibreHU-Helper-main.apk` et `release.txt`, lus par LibreHU Apps). L'APK est signé avec la clé commune des applis
-LibreHU (`keystore/`) et **optimisé par R8** (sans renommage, `app/proguard-rules.pro`) : en cas de « class / method
+`LibreHU-Helper-main.apk` et `release.txt`, lus par LibreHU Apps). L'APK est signé par la CI avec la clé des applis
+LibreHU 2026 (`tools/ci/sign_apps_key_2026.sh`) et **optimisé par R8** (sans renommage, `app/proguard-rules.pro`) : en cas de « class / method
 not found », regarder `usage.txt` dans l'artefact *R8 reports* de la CI.
 
 
