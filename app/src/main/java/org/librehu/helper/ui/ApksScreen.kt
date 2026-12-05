@@ -51,7 +51,7 @@ fun ApksScreen() {
                 listOfNotNull(
                     a.pkg,
                     a.version,
-                    a.role.label + (a.role.librehu?.let { " → $it" } ?: ""),
+                    roleText(a.role),
                     stringResource(R.string.apks_score, a.score, a.reasons.joinToString()),
                     if (a.enabled) null else stringResource(R.string.apks_disabled),
                 ).joinToString("\n")

@@ -54,7 +54,7 @@ fun DumpScreen() {
                 Hint(stringResource(R.string.dump_hint))
                 if (root == null) Body(stringResource(R.string.need_root))
                 if (platform?.mediatek == true) {
-                    Body(stringResource(R.string.dump_mtk, platform?.label ?: ""))
+                    Body(stringResource(R.string.dump_mtk, if (platform == Device.Platform.AUTOCHIPS) stringResource(R.string.platform_autochips) else platform?.label ?: ""))
                     Hint(stringResource(R.string.dump_scatter_hint))
                     scatter?.let { (_, info) -> Hint(stringResource(R.string.dump_scatter_loaded, info.entries.size, info.platform.ifEmpty { "?" })) }
                 }

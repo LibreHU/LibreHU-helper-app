@@ -182,4 +182,18 @@
     <string name="info_others">其他專案的程式碼、資源和資料</string>
     <string name="info_others_hint">點按一項查看其授權。</string>
     <string name="info_close">關閉</string>
+    <string name="role_mcu_service">MCU / 車輛服務</string>
+    <string name="role_canbus">CAN 解碼盒</string>
+    <string name="role_bluetooth">藍牙電話</string>
+    <string name="role_radio">收音機</string>
+    <string name="role_wheel_keys">方向盤按鍵</string>
+    <string name="role_launcher">啟動器</string>
+    <string name="role_camera">倒車影像 / 行車記錄器</string>
+    <string name="role_avin">AV 輸入</string>
+    <string name="role_settings">車輛設定</string>
+    <string name="role_other">其他</string>
+    <string name="role_by_dialer">LibreHU 電話 + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU 按鍵 (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service（倒車影像）</string>
+    <string name="platform_autochips">Autochips（基於 MediaTek）</string>
 </resources>

@@ -182,4 +182,18 @@
     <string name="info_others">Código, recursos y datos de otros proyectos</string>
     <string name="info_others_hint">Toca uno para leer su licencia.</string>
     <string name="info_close">Cerrar</string>
+    <string name="role_mcu_service">MCU / servicio del coche</string>
+    <string name="role_canbus">Caja CAN</string>
+    <string name="role_bluetooth">Teléfono Bluetooth</string>
+    <string name="role_radio">Radio</string>
+    <string name="role_wheel_keys">Mandos del volante</string>
+    <string name="role_launcher">Launcher</string>
+    <string name="role_camera">Cámara de marcha atrás / DVR</string>
+    <string name="role_avin">Entrada AV</string>
+    <string name="role_settings">Ajustes del coche</string>
+    <string name="role_other">Otro</string>
+    <string name="role_by_dialer">LibreHU Teléfono + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU Botones (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (cámara trasera)</string>
+    <string name="platform_autochips">Autochips (basado en MediaTek)</string>
 </resources>

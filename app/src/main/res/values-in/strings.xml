@@ -182,4 +182,18 @@
     <string name="info_others">Kode, sumber daya, dan data proyek lain</string>
     <string name="info_others_hint">Ketuk salah satu untuk membaca lisensinya.</string>
     <string name="info_close">Tutup</string>
+    <string name="role_mcu_service">MCU / layanan mobil</string>
+    <string name="role_canbus">Kotak CAN</string>
+    <string name="role_bluetooth">Telepon Bluetooth</string>
+    <string name="role_radio">Radio</string>
+    <string name="role_wheel_keys">Tombol setir</string>
+    <string name="role_launcher">Peluncur</string>
+    <string name="role_camera">Kamera mundur / DVR</string>
+    <string name="role_avin">Input AV</string>
+    <string name="role_settings">Setelan mobil</string>
+    <string name="role_other">Lainnya</string>
+    <string name="role_by_dialer">LibreHU Telepon + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU Tombol (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (kamera belakang)</string>
+    <string name="platform_autochips">Autochips (berbasis MediaTek)</string>
 </resources>

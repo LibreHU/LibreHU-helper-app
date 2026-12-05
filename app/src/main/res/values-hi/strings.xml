@@ -182,4 +182,18 @@
     <string name="info_others">दूसरी परियोजनाओं का कोड, संसाधन और डेटा</string>
     <string name="info_others_hint">लाइसेंस पढ़ने के लिए किसी एक पर टैप करें।</string>
     <string name="info_close">बंद करें</string>
+    <string name="role_mcu_service">MCU / कार सेवा</string>
+    <string name="role_canbus">CAN बॉक्स</string>
+    <string name="role_bluetooth">Bluetooth फ़ोन</string>
+    <string name="role_radio">रेडियो</string>
+    <string name="role_wheel_keys">स्टीयरिंग व्हील बटन</string>
+    <string name="role_launcher">लॉन्चर</string>
+    <string name="role_camera">रिवर्स कैमरा / DVR</string>
+    <string name="role_avin">AV इनपुट</string>
+    <string name="role_settings">कार सेटिंग्स</string>
+    <string name="role_other">अन्य</string>
+    <string name="role_by_dialer">LibreHU फ़ोन + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU बटन (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (रियर कैमरा)</string>
+    <string name="platform_autochips">Autochips (MediaTek आधारित)</string>
 </resources>

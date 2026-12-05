@@ -182,4 +182,18 @@
     <string name="info_others">Code, bronnen en gegevens van andere projecten</string>
     <string name="info_others_hint">Tik er een aan om de licentie te lezen.</string>
     <string name="info_close">Sluiten</string>
+    <string name="role_mcu_service">MCU / autoservice</string>
+    <string name="role_canbus">CAN-box</string>
+    <string name="role_bluetooth">Bluetooth-telefoon</string>
+    <string name="role_radio">Radio</string>
+    <string name="role_wheel_keys">Stuurwielknoppen</string>
+    <string name="role_launcher">Launcher</string>
+    <string name="role_camera">Achteruitrijcamera / DVR</string>
+    <string name="role_avin">AV-ingang</string>
+    <string name="role_settings">Auto-instellingen</string>
+    <string name="role_other">Overig</string>
+    <string name="role_by_dialer">LibreHU Telefoon + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU Knoppen (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (achteruitrijcamera)</string>
+    <string name="platform_autochips">Autochips (op basis van MediaTek)</string>
 </resources>

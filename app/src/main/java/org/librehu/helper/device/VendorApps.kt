@@ -5,6 +5,8 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.os.Process
+import androidx.annotation.StringRes
+import org.librehu.helper.R
 
 /**
  * The head unit maker's apps, found without a fixed list: package names differ from one maker and firmware to the
@@ -18,20 +20,25 @@ import android.os.Process
  */
 object VendorApps {
     enum class Role(
+        /** English, for the reports (apps.txt, system.txt). */
         val label: String,
         /** LibreHU app taking the role over, null when none does. */
         val librehu: String?,
+        /** [label] in the user's language, for the screens. */
+        @StringRes val text: Int,
+        /** [librehu] in the user's language when it holds words, not only app names. */
+        @StringRes val librehuText: Int? = null,
     ) {
-        MCU_SERVICE("MCU / car service", "LibreHU-service"),
-        CANBUS("CAN box", "LibreHU-service"),
-        BLUETOOTH("Bluetooth phone", "LibreHU Téléphone + LibreHU-service"),
-        RADIO("Radio", "LibreHU FM"),
-        WHEEL_KEYS("Steering wheel keys", "LibreHU Touches (BtnRemap)"),
-        LAUNCHER("Launcher", "LibreHU Launcher"),
-        CAMERA("Reverse camera / DVR", "LibreHU-service (caméra de recul)"),
-        AVIN("AV input", "LibreHU-service (AUX)"),
-        SETTINGS("Car settings", "LibreHU-service"),
-        OTHER("Other", null),
+        MCU_SERVICE("MCU / car service", "LibreHU-service", R.string.role_mcu_service),
+        CANBUS("CAN box", "LibreHU-service", R.string.role_canbus),
+        BLUETOOTH("Bluetooth phone", "LibreHU Phone + LibreHU-service", R.string.role_bluetooth, R.string.role_by_dialer),
+        RADIO("Radio", "LibreHU FM", R.string.role_radio),
+        WHEEL_KEYS("Steering wheel keys", "LibreHU Buttons (BtnRemap)", R.string.role_wheel_keys, R.string.role_by_btnremap),
+        LAUNCHER("Launcher", "LibreHU Launcher", R.string.role_launcher),
+        CAMERA("Reverse camera / DVR", "LibreHU-service (rear camera)", R.string.role_camera, R.string.role_by_camera),
+        AVIN("AV input", "LibreHU-service (AUX)", R.string.role_avin),
+        SETTINGS("Car settings", "LibreHU-service", R.string.role_settings),
+        OTHER("Other", null, R.string.role_other),
     }
 
     data class App(

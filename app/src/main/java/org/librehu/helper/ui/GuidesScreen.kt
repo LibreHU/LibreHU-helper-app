@@ -68,7 +68,7 @@ fun GuidesScreen() {
         }
         items(replaceable, key = { it.pkg }) { a ->
             Card(a.label) {
-                Hint("${a.pkg} · ${a.role.label}" + (a.role.librehu?.let { " → $it" } ?: "") + if (a.enabled) "" else " · " + stringResource(R.string.apks_disabled))
+                Hint("${a.pkg} · ${roleText(a.role)}" + if (a.enabled) "" else " · " + stringResource(R.string.apks_disabled))
                 Mono("adb shell pm disable-user --user 0 ${a.pkg}")
                 Mono("su -c pm disable ${a.pkg}")
                 Mono("adb shell pm enable ${a.pkg}")

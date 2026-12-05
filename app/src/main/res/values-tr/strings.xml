@@ -182,4 +182,18 @@
     <string name="info_others">Diğer projelerin kodu, kaynakları ve verileri</string>
     <string name="info_others_hint">Lisansını okumak için birine dokunun.</string>
     <string name="info_close">Kapat</string>
+    <string name="role_mcu_service">MCU / araç servisi</string>
+    <string name="role_canbus">CAN kutusu</string>
+    <string name="role_bluetooth">Bluetooth telefon</string>
+    <string name="role_radio">Radyo</string>
+    <string name="role_wheel_keys">Direksiyon tuşları</string>
+    <string name="role_launcher">Başlatıcı</string>
+    <string name="role_camera">Geri görüş kamerası / DVR</string>
+    <string name="role_avin">AV girişi</string>
+    <string name="role_settings">Araç ayarları</string>
+    <string name="role_other">Diğer</string>
+    <string name="role_by_dialer">LibreHU Telefon + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU Tuşlar (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (geri görüş kamerası)</string>
+    <string name="platform_autochips">Autochips (MediaTek tabanlı)</string>
 </resources>

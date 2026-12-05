@@ -182,4 +182,18 @@
     <string name="info_others">โค้ด ทรัพยากร และข้อมูลจากโครงการอื่น</string>
     <string name="info_others_hint">แตะรายการเพื่ออ่านสัญญาอนุญาต</string>
     <string name="info_close">ปิด</string>
+    <string name="role_mcu_service">MCU / บริการรถยนต์</string>
+    <string name="role_canbus">กล่อง CAN</string>
+    <string name="role_bluetooth">โทรศัพท์ Bluetooth</string>
+    <string name="role_radio">วิทยุ</string>
+    <string name="role_wheel_keys">ปุ่มบนพวงมาลัย</string>
+    <string name="role_launcher">ตัวเรียกใช้งาน</string>
+    <string name="role_camera">กล้องถอยหลัง / DVR</string>
+    <string name="role_avin">อินพุต AV</string>
+    <string name="role_settings">การตั้งค่ารถยนต์</string>
+    <string name="role_other">อื่น ๆ</string>
+    <string name="role_by_dialer">LibreHU โทรศัพท์ + LibreHU-service</string>
+    <string name="role_by_btnremap">LibreHU ปุ่ม (BtnRemap)</string>
+    <string name="role_by_camera">LibreHU-service (กล้องถอยหลัง)</string>
+    <string name="platform_autochips">Autochips (พื้นฐาน MediaTek)</string>
 </resources>
