@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chinese (Traditional) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">收集將 LibreHU 移植到其他車機、ROM、MCU、CAN 解碼盒或車型所需的技術資訊。唯讀：不會變更裝置上的任何內容。</string>
     <string name="tab_report">報告</string>
     <string name="tab_compat">相容性</string>

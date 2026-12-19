@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Vietnamese translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Thu thập thông tin kỹ thuật cần thiết để chuyển LibreHU sang màn hình ô tô, ROM, MCU, hộp CAN hoặc xe khác. Chỉ đọc: không thay đổi gì trên thiết bị.</string>
     <string name="tab_report">Báo cáo</string>
     <string name="tab_compat">Tương thích</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Indonesian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Mengumpulkan informasi teknis yang dibutuhkan untuk mem-porting LibreHU ke head unit, ROM, MCU, CAN box, atau mobil lain. Hanya membaca: tidak ada yang diubah di perangkat.</string>
     <string name="tab_report">Laporan</string>
     <string name="tab_compat">Kompatibilitas</string>

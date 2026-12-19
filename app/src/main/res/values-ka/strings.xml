@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Georgian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">აგროვებს ტექნიკურ ინფორმაციას, რომელიც საჭიროა LibreHU-ის სხვა მაგნიტოლაზე, ROM-ზე, MCU-ზე, CAN ბლოკზე ან მანქანაზე გადასატანად. მხოლოდ კითხვა: მოწყობილობაზე არაფერი იცვლება.</string>
     <string name="tab_report">ანგარიში</string>
     <string name="tab_compat">თავსებადობა</string>

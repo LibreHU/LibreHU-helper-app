@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Romanian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Adună informațiile tehnice necesare pentru a porta LibreHU pe altă unitate multimedia, ROM, MCU, cutie CAN sau mașină. Doar citire: nimic nu se schimbă pe aparat.</string>
     <string name="tab_report">Raport</string>
     <string name="tab_compat">Compatibilitate</string>

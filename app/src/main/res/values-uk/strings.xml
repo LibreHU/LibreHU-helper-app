@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Ukrainian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Збирає технічні відомості, потрібні для перенесення LibreHU на іншу магнітолу, прошивку, MCU, CAN-адаптер чи автомобіль. Лише читання: на пристрої нічого не змінюється.</string>
     <string name="tab_report">Звіт</string>
     <string name="tab_compat">Сумісність</string>

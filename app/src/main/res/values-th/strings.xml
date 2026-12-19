@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Thai translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">รวบรวมข้อมูลทางเทคนิคที่จำเป็นในการพอร์ต LibreHU ไปยังจอติดรถยนต์ ROM, MCU, กล่อง CAN หรือรถยนต์อื่น อ่านอย่างเดียว: ไม่มีการเปลี่ยนแปลงใด ๆ บนเครื่อง</string>
     <string name="tab_report">รายงาน</string>
     <string name="tab_compat">ความเข้ากันได้</string>

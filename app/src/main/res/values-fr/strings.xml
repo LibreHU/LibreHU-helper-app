@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Rassemble les informations techniques nécessaires pour porter LibreHU sur un autre autoradio, une autre ROM, une autre MCU, un autre boîtier CAN ou une autre voiture. Lecture seule : rien n\'est modifié sur l\'autoradio.</string>
     <string name="tab_report">Rapport</string>
     <string name="tab_compat">Compatibilité</string>

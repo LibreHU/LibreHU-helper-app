@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Turkish translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">LibreHU\'yu başka bir multimedya ünitesine, ROM\'a, MCU\'ya, CAN kutusuna veya araca taşımak için gereken teknik bilgileri toplar. Yalnızca okur: cihazda hiçbir şey değiştirilmez.</string>
     <string name="tab_report">Rapor</string>
     <string name="tab_compat">Uyumluluk</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Russian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Собирает технические сведения, нужные для переноса LibreHU на другую магнитолу, прошивку, MCU, CAN-адаптер или автомобиль. Только чтение: на устройстве ничего не меняется.</string>
     <string name="tab_report">Отчёт</string>
     <string name="tab_compat">Совместимость</string>

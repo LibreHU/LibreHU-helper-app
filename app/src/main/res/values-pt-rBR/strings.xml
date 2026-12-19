@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Portuguese (Brazil) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Reúne as informações técnicas necessárias para portar o LibreHU para outra central multimídia, ROM, MCU, caixa CAN ou carro. Somente leitura: nada é alterado no aparelho.</string>
     <string name="tab_report">Relatório</string>
     <string name="tab_compat">Compatibilidade</string>

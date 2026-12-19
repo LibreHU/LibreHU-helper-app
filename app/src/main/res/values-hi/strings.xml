@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Hindi translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">LibreHU को किसी दूसरी हेड यूनिट, ROM, MCU, CAN बॉक्स या कार पर पोर्ट करने के लिए ज़रूरी तकनीकी जानकारी इकट्ठा करता है। केवल पढ़ता है: डिवाइस पर कुछ नहीं बदला जाता।</string>
     <string name="tab_report">रिपोर्ट</string>
     <string name="tab_compat">संगतता</string>

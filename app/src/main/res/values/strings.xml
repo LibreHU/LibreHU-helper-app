@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Collects the technical information needed to port LibreHU to another head unit, ROM, MCU, CAN box or car. Read only: nothing on the unit is changed.</string>
     <string name="tab_report">Report</string>
     <string name="tab_compat">Compatibility</string>

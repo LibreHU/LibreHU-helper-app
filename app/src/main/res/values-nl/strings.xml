@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Dutch translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Verzamelt de technische gegevens die nodig zijn om LibreHU naar een andere autoradio, ROM, MCU, CAN-box of auto over te zetten. Alleen lezen: er wordt niets aan het apparaat veranderd.</string>
     <string name="tab_report">Rapport</string>
     <string name="tab_compat">Compatibiliteit</string>

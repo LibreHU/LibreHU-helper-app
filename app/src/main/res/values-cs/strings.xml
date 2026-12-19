@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Czech translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Helper</string>
+    <string name="app_name">LibreHU Helper Beta</string>
     <string name="intro">Sbírá technické informace potřebné k portu LibreHU na jiné autorádio, ROM, MCU, CAN box nebo auto. Jen čtení: na zařízení se nic nemění.</string>
     <string name="tab_report">Zpráva</string>
     <string name="tab_compat">Kompatibilita</string>
