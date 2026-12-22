@@ -179,7 +179,7 @@ object Diagnostic {
             appendLine()
             appendLine("device: ${Build.MANUFACTURER} ${Build.MODEL} (${Build.DEVICE}), Android sdk ${Build.VERSION.SDK_INT}")
             appendLine("root: ${Su.get() ?: "none"}")
-            appendLine("anonymised: ${if (anonymise) "yes (serials, IMEI, MAC addresses, Android ID, GPS positions)" else "NO"}")
+            appendLine("anonymised: ${if (anonymise) "yes (serials, IMEI, MAC and Internet addresses, Wi-Fi names, Android ID, GPS positions)" else "NO"}")
             appendLine("sections: ${sections.joinToString { app.getString(it.title) }}")
             appendLine()
             appendLine("manifest.json lists every file with its size and SHA-256, and what was left out and why.")
