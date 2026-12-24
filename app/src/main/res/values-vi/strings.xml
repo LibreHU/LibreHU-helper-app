@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: cũ hơn Android 9</string>
     <string name="k_android_fix">Ứng dụng LibreHU cần ít nhất Android 9 (minSdk 28).</string>
     <string name="k_abi">Kiến trúc bộ xử lý</string>
-    <string name="k_abi_bad">%1$s: không có arm64-v8a</string>
-    <string name="k_abi_fix">LibreHU-service chỉ có mã gốc cho arm64-v8a: cần dựng lại cho kiến trúc này.</string>
+    <string name="k_abi_bad">%1$s: không có arm64-v8a / armeabi-v7a</string>
+    <string name="k_abi_fix">LibreHU-service chỉ có mã gốc cho arm64-v8a / armeabi-v7a: cần dựng lại cho kiến trúc này.</string>
     <string name="k_soc">Dòng SoC</string>
     <string name="k_soc_ac">%1$s: cùng dòng với UJC201 tham chiếu, trình điều khiển và đường dẫn gần nhất.</string>
     <string name="k_soc_mtk">%1$s: MediaTek, nền tảng của Autochips.</string>

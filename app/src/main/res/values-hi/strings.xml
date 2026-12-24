@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: Android 9 से पुराना</string>
     <string name="k_android_fix">LibreHU ऐप को कम से कम Android 9 (minSdk 28) चाहिए।</string>
     <string name="k_abi">प्रोसेसर आर्किटेक्चर</string>
-    <string name="k_abi_bad">%1$s: arm64-v8a नहीं</string>
-    <string name="k_abi_fix">LibreHU-service में केवल arm64-v8a के लिए नेटिव कोड है: इसे इस आर्किटेक्चर के लिए बनाना होगा।</string>
+    <string name="k_abi_bad">%1$s: arm64-v8a / armeabi-v7a नहीं</string>
+    <string name="k_abi_fix">LibreHU-service में केवल arm64-v8a / armeabi-v7a के लिए नेटिव कोड है: इसे इस आर्किटेक्चर के लिए बनाना होगा।</string>
     <string name="k_soc">SoC परिवार</string>
     <string name="k_soc_ac">%1$s: संदर्भ UJC201 जैसा ही परिवार, सबसे नज़दीकी ड्राइवर और पाथ।</string>
     <string name="k_soc_mtk">%1$s: MediaTek, Autochips का आधार।</string>

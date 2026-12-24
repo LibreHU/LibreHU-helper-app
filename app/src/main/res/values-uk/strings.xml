@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: старіше за Android 9</string>
     <string name="k_android_fix">Застосункам LibreHU потрібен щонайменше Android 9 (minSdk 28).</string>
     <string name="k_abi">Архітектура процесора</string>
-    <string name="k_abi_bad">%1$s: немає arm64-v8a</string>
-    <string name="k_abi_fix">LibreHU-service містить нативний код лише для arm64-v8a: його довелося б зібрати під цю архітектуру.</string>
+    <string name="k_abi_bad">%1$s: немає arm64-v8a / armeabi-v7a</string>
+    <string name="k_abi_fix">LibreHU-service містить нативний код лише для arm64-v8a / armeabi-v7a: його довелося б зібрати під цю архітектуру.</string>
     <string name="k_soc">Сімейство SoC</string>
     <string name="k_soc_ac">%1$s: те саме сімейство, що в еталонної UJC201, найближчі драйвери й шляхи.</string>
     <string name="k_soc_mtk">%1$s: MediaTek, основа Autochips.</string>
