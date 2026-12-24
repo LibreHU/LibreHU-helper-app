@@ -48,7 +48,8 @@ object Su {
         listOf(
             Manager(
                 "KernelSU Next",
-                listOf("com.rifsxd.ksunext"),
+                // The second one: LibreHU's 32-bit build (AC8227L units, the official app is 64-bit only)
+                listOf("com.rifsxd.ksunext", "org.librehu.ksunext"),
                 listOf("/data/adb/ksud", "/data/adb/ksu"),
                 listOf(listOf("su"), listOf("/system/bin/su"), listOf("/data/adb/ksu/bin/su")),
             ),
