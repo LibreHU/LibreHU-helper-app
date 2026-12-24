@@ -24,10 +24,10 @@ static int open_retry(const char *path, int flags) {
     return fd;
 }
 
-static long now_ms(void) {
+static int64_t now_ms(void) {
     struct timespec ts;
     clock_gettime(CLOCK_MONOTONIC, &ts);
-    return ts.tv_sec * 1000L + ts.tv_nsec / 1000000L;
+    return ts.tv_sec * INT64_C(1000) + ts.tv_nsec / 1000000; // a 32-bit long is full after 24 days
 }
 
 /*
@@ -180,9 +180,9 @@ Java_org_librehu_helper_hw_HwNative_serialRead(JNIEnv *env, jclass cls, jstring 
     }
     static uint8_t buf[MAX_SERIAL];
     int n = 0;
-    long end = now_ms() + ms;
+    int64_t end = now_ms() + ms;
     while (n < MAX_SERIAL) {
-        long left = end - now_ms();
+        int64_t left = end - now_ms();
         if (left <= 0) break;
         struct pollfd p = {.fd = fd, .events = POLLIN};
         int r = poll(&p, 1, (int) left);

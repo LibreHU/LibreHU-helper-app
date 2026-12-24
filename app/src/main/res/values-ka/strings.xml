@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: Android 9-ზე ძველი</string>
     <string name="k_android_fix">LibreHU-ის აპებს სჭირდება მინიმუმ Android 9 (minSdk 28).</string>
     <string name="k_abi">პროცესორის არქიტექტურა</string>
-    <string name="k_abi_bad">%1$s: arm64-v8a არ არის</string>
-    <string name="k_abi_fix">LibreHU-service შეიცავს ნატიურ კოდს მხოლოდ arm64-v8a-სთვის: საჭირო იქნება ამ არქიტექტურისთვის აწყობა.</string>
+    <string name="k_abi_bad">%1$s: arm64-v8a / armeabi-v7a არ არის</string>
+    <string name="k_abi_fix">LibreHU-service შეიცავს ნატიურ კოდს მხოლოდ arm64-v8a / armeabi-v7a-სთვის: საჭირო იქნება ამ არქიტექტურისთვის აწყობა.</string>
     <string name="k_soc">SoC-ის ოჯახი</string>
     <string name="k_soc_ac">%1$s: იგივე ოჯახი, რაც საორიენტაციო UJC201-ს, ყველაზე ახლო დრაივერები და გზები.</string>
     <string name="k_soc_mtk">%1$s: MediaTek, Autochips-ის საფუძველი.</string>

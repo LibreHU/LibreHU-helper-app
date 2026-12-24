@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d：低於 Android 9</string>
     <string name="k_android_fix">LibreHU 應用程式至少需要 Android 9（minSdk 28）。</string>
     <string name="k_abi">處理器架構</string>
-    <string name="k_abi_bad">%1$s：沒有 arm64-v8a</string>
-    <string name="k_abi_fix">LibreHU-service 只包含 arm64-v8a 的原生程式碼：需要為此架構重新建置。</string>
+    <string name="k_abi_bad">%1$s：沒有 arm64-v8a / armeabi-v7a</string>
+    <string name="k_abi_fix">LibreHU-service 只包含 arm64-v8a / armeabi-v7a 的原生程式碼：需要為此架構重新建置。</string>
     <string name="k_soc">SoC 系列</string>
     <string name="k_soc_ac">%1$s：與參考機型 UJC201 同系列，驅動程式和路徑最接近。</string>
     <string name="k_soc_mtk">%1$s：MediaTek，Autochips 的基礎。</string>

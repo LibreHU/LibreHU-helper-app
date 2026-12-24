@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: anterior a Android 9</string>
     <string name="k_android_fix">Las apps de LibreHU necesitan Android 9 como mínimo (minSdk 28).</string>
     <string name="k_abi">Arquitectura del procesador</string>
-    <string name="k_abi_bad">%1$s: sin arm64-v8a</string>
-    <string name="k_abi_fix">LibreHU-service incluye código nativo solo para arm64-v8a: habría que compilarlo para esta arquitectura.</string>
+    <string name="k_abi_bad">%1$s: sin arm64-v8a / armeabi-v7a</string>
+    <string name="k_abi_fix">LibreHU-service incluye código nativo solo para arm64-v8a / armeabi-v7a: habría que compilarlo para esta arquitectura.</string>
     <string name="k_soc">Familia del SoC</string>
     <string name="k_soc_ac">%1$s: misma familia que el UJC201 de referencia, los controladores y rutas más cercanos.</string>
     <string name="k_soc_mtk">%1$s: MediaTek, la base de Autochips.</string>

@@ -31,8 +31,8 @@ jobs:
       - name: Android SDK licences
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
 
-      - name: Unit tests (device tree text)
-        run: ./gradlew --no-daemon :app:testDebugUnitTest --tests 'org.librehu.helper.collect.DeviceTreeTextTest'
+      - name: Unit tests (device tree text, processor check)
+        run: ./gradlew --no-daemon :app:testDebugUnitTest --tests 'org.librehu.helper.collect.DeviceTreeTextTest' --tests 'org.librehu.helper.compat.CompatibilityAbiTest'
 
       - name: Build APK (release, R8)
         run: ./gradlew --no-daemon :app:assembleRelease

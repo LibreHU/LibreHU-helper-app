@@ -13,7 +13,7 @@ import org.librehu.helper.root.Su
 
 /**
  * How well this head unit suits LibreHU, check by check, each with what may go wrong and what to try. Based on what
- * the LibreHU apps need (minSdk 28, arm64 for LibreHU-service, root for its hardware functions, the MCU on a serial
+ * the LibreHU apps need (minSdk 28, a 64-bit or 32-bit ARM processor, root for its hardware functions, the MCU on a serial
  * port that nobody else holds) and on what the UJC201 port taught (fake Android version, maker's service holding
  * the MCU port, verified boot).
  */
@@ -27,6 +27,8 @@ object Compatibility {
         /** Basic troubleshooting, empty when nothing to do. */
         val fix: String = "",
     )
+
+    internal fun abiSupported(abis: List<String>): Boolean = "arm64-v8a" in abis || "armeabi-v7a" in abis
 
     fun run(context: Context): List<Check> {
         val c = ArrayList<Check>()
@@ -49,10 +51,10 @@ object Compatibility {
             add(Level.PROBLEM, R.string.k_android, s(R.string.k_android_old, arrayOf(sdk)), context.getString(R.string.k_android_fix))
         }
 
-        // ABI: LibreHU-service ships arm64-v8a native code only.
+        // ABI: the LibreHU apps ship arm64-v8a and armeabi-v7a native code (UJC201 and JCAC10003).
         val abis = Build.SUPPORTED_ABIS.toList()
         when {
-            "arm64-v8a" in abis -> add(Level.OK, R.string.k_abi, abis.joinToString())
+            abiSupported(abis) -> add(Level.OK, R.string.k_abi, abis.joinToString())
             else -> add(Level.PROBLEM, R.string.k_abi, s(R.string.k_abi_bad, arrayOf(abis.joinToString())), context.getString(R.string.k_abi_fix))
         }
 

@@ -63,8 +63,8 @@
     <string name="k_android_old">SDK %1$d: Android 9\'dan eski</string>
     <string name="k_android_fix">LibreHU uygulamaları en az Android 9 gerektirir (minSdk 28).</string>
     <string name="k_abi">İşlemci mimarisi</string>
-    <string name="k_abi_bad">%1$s: arm64-v8a yok</string>
-    <string name="k_abi_fix">LibreHU-service yalnızca arm64-v8a için yerel kod içerir: bu mimari için derlenmesi gerekir.</string>
+    <string name="k_abi_bad">%1$s: arm64-v8a / armeabi-v7a yok</string>
+    <string name="k_abi_fix">LibreHU-service yalnızca arm64-v8a / armeabi-v7a için yerel kod içerir: bu mimari için derlenmesi gerekir.</string>
     <string name="k_soc">SoC ailesi</string>
     <string name="k_soc_ac">%1$s: referans UJC201 ile aynı aile, en yakın sürücüler ve yollar.</string>
     <string name="k_soc_mtk">%1$s: MediaTek, Autochips\'in temeli.</string>
